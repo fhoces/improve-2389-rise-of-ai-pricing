@@ -1,0 +1,129 @@
+item	x	note	ours	published
+computing cost	2010	cards	0.441038	0.441
+computing cost	2011	interpolated	0.374315	0.374
+computing cost	2012	interpolated	0.307591	0.308
+computing cost	2013	cards	0.240868	0.241
+computing cost	2014	cards	0.18482	0.185
+computing cost	2015	cards	0.191942	0.192
+computing cost	2016	cards	0.0857053	0.086
+computing cost	2017	cards	0.0996468	0.1
+computing cost	2018	cards	0.090128	0.09
+computing cost	2019	interpolated	0.064375	0.064
+computing cost	2020	cards	0.0386221	0.039
+computing cost	2021	interpolated	0.035611	0.036
+computing cost	2022	cards	0.0326	0.033
+computing cost	2023	printed	0.017	0.017
+Figure 5a, journal	2010		0.490051	0.487623
+Figure 5a, journal	2011		0.385841	0.385947
+Figure 5a, journal	2012	covered	0.303791	0.301534
+Figure 5a, journal	2013	covered	0.239189	0.239435
+Figure 5a, journal	2014	covered	0.188325	0.189569
+Figure 5a, journal	2015		0.148277	0.148364
+Figure 5a, journal	2016		0.116745	0.116522
+Figure 5a, journal	2017	covered	0.0919192	0.0914795
+Figure 5a, journal	2018		0.0723723	0.0721522
+Figure 5a, journal	2019		0.0569821	0.0570987
+Figure 5a, journal	2020	covered	0.0448647	0.0444341
+Figure 5a, journal	2021		0.0353241	0.0354737
+Figure 5a, journal	2022	covered	0.0278124	0.0276567
+Figure 5a, journal	2023		0.021898	0.0221439
+Figure 5b, journal	2010	covered	0.00175975	0.00173681
+Figure 5b, journal	2011		0.00223504	0.00227687
+Figure 5b, journal	2012	covered	0.00283869	0.00298288
+Figure 5b, journal	2013		0.00360539	0.00361698
+Figure 5b, journal	2014	covered	0.00457916	
+Figure 5b, journal	2015		0.00581593	0.00582483
+Figure 5b, journal	2016		0.00738675	0.00738878
+Figure 5b, journal	2017		0.00938181	0.00941853
+Figure 5b, journal	2018		0.0119157	0.0119265
+Figure 5b, journal	2019		0.015134	0.0151571
+Figure 5b, journal	2020		0.0192215	0.0192521
+Figure 5b, journal	2021		0.024413	0.0244534
+Figure 5b, journal	2022		0.0310067	0.0310485
+Figure 5b, journal	2023		0.0393812	0.0392379
+Figure 5c, journal	2010	covered	0.000973963	0.00101616
+Figure 5c, journal	2011		0.00123669	0.00125243
+Figure 5c, journal	2012		0.00157018	0.0015969
+Figure 5c, journal	2013		0.00199343	0.00203592
+Figure 5c, journal	2014	covered	0.00253046	0.00266766
+Figure 5c, journal	2015		0.00321172	0.00325739
+Figure 5c, journal	2016		0.00407562	0.00410875
+Figure 5c, journal	2017		0.00517071	0.00520657
+Figure 5c, journal	2018		0.00655809	0.00659478
+Figure 5c, journal	2019		0.00831462	0.00837406
+Figure 5c, journal	2020		0.0105366	0.0105954
+Figure 5c, journal	2021		0.0133445	0.0134191
+Figure 5c, journal	2022		0.0168878	0.016966
+Figure 5c, journal	2023		0.0213516	0.0212962
+Figure 5d, journal	0.153773		0	-2.23283e-05
+Figure 5d, journal	0.914085	covered	0	
+Figure 5d, journal	1.69162	covered	0	-3.33096e-05
+Figure 5d, journal	2.47906		0	-3.36782e-05
+Figure 5d, journal	3.27211	covered	0	
+Figure 5d, journal	4.06827		0	8.02363e-05
+Figure 5d, journal	4.87518		0.00721003	0.0071147
+Figure 5d, journal	5.67602		0.00879231	0.00877368
+Figure 5d, journal	6.47782		0.0107181	0.0107361
+Figure 5d, journal	7.28043		0.0130601	0.0130746
+Figure 5d, journal	8.08384	covered	0.0159057	0.0160853
+Figure 5d, journal	8.88811		0.019359	0.0193809
+Figure 5d, journal	9.69338		0.0235443	0.0235682
+Figure 5d, journal	10.4998		0.0286079	0.0286227
+Figure 5d, journal	11.3076		0.0347219	0.0346074
+Figure 5a, working paper	2010		0.490051	0.487681
+Figure 5a, working paper	2011		0.385841	0.386149
+Figure 5a, working paper	2012	covered	0.303791	0.301951
+Figure 5a, working paper	2013	covered	0.239189	0.240102
+Figure 5a, working paper	2014	covered	0.188325	0.189561
+Figure 5a, working paper	2015		0.148277	0.148118
+Figure 5a, working paper	2016		0.116745	0.116522
+Figure 5a, working paper	2017	covered	0.0919192	0.0917225
+Figure 5a, working paper	2018		0.0723723	0.0722544
+Figure 5a, working paper	2019		0.0569821	0.0567884
+Figure 5a, working paper	2020	covered	0.0448647	0.0447724
+Figure 5a, working paper	2021		0.0353241	0.035197
+Figure 5a, working paper	2022	covered	0.0278124	0.027589
+Figure 5a, working paper	2023		0.021898	0.0220104
+Figure 5b, working paper	2010	covered	0.00175975	0.00174739
+Figure 5b, working paper	2011		0.00223504	0.00222527
+Figure 5b, working paper	2012	covered	0.00283869	0.00298269
+Figure 5b, working paper	2013		0.00360539	0.00357983
+Figure 5b, working paper	2014	covered	0.00457916	0.00436125
+Figure 5b, working paper	2015		0.00581593	0.00577599
+Figure 5b, working paper	2016		0.00738675	0.00732739
+Figure 5b, working paper	2017		0.00938181	0.00930415
+Figure 5b, working paper	2018		0.0119157	0.0118207
+Figure 5b, working paper	2019		0.015134	0.015004
+Figure 5b, working paper	2020		0.0192215	0.0190603
+Figure 5b, working paper	2021		0.024413	0.024209
+Figure 5b, working paper	2022		0.0310067	0.0307462
+Figure 5b, working paper	2023		0.0393812	0.0388253
+Figure 5c, working paper	2010	covered	0.000973963	0.000965377
+Figure 5c, working paper	2011		0.00123669	0.00122848
+Figure 5c, working paper	2012		0.00157018	0.00156358
+Figure 5c, working paper	2013		0.00199343	0.00198651
+Figure 5c, working paper	2014	covered	0.00253046	0.00263487
+Figure 5c, working paper	2015		0.00321172	0.00320911
+Figure 5c, working paper	2016		0.00407562	0.00407189
+Figure 5c, working paper	2017		0.00517071	0.00517138
+Figure 5c, working paper	2018		0.00655809	0.00656114
+Figure 5c, working paper	2019		0.00831462	0.00832094
+Figure 5c, working paper	2020		0.0105366	0.0105478
+Figure 5c, working paper	2021		0.0133445	0.0133661
+Figure 5c, working paper	2022		0.0168878	0.0169205
+Figure 5c, working paper	2023		0.0213516	0.0212763
+Figure 5d, working paper	0.153773		0	-1.77367e-05
+Figure 5d, working paper	0.914085	covered	0	
+Figure 5d, working paper	1.69162	covered	0	
+Figure 5d, working paper	2.47906	covered	0	
+Figure 5d, working paper	3.27211		0	-1.77367e-05
+Figure 5d, working paper	4.06827		0	0.000121556
+Figure 5d, working paper	4.87518		0.00721003	0.00708592
+Figure 5d, working paper	5.67602		0.00879231	0.00880259
+Figure 5d, working paper	6.47782	covered	0.0107181	0.0107312
+Figure 5d, working paper	7.28043		0.0130601	0.0130848
+Figure 5d, working paper	8.08384		0.0159057	0.0159359
+Figure 5d, working paper	8.88811		0.019359	0.0193905
+Figure 5d, working paper	9.69338		0.0235443	0.0235839
+Figure 5d, working paper	10.4998		0.0286079	0.0286561
+Figure 5d, working paper	11.3076		0.0347219	0.0345962

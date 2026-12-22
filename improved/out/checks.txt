@@ -1,0 +1,28 @@
+A. Computing cost built from public data (2023 value taken as printed, so 13 of 14 years are checked)
+  Table F1, printed to three decimals: 13 of 13 equal: passed (9 of 9 years with cards, 4 of 4 interpolated years)
+  2017 is not an independent check: its printed value decided which TITAN cards count
+  Authors' workbook: largest gap 0.0153 percent: passed; largest gap in the years with cards 0.00021 percent, in 2017 0.00003
+B. The authors' workbook against their Table F1
+  ai_share: 14 of 14 equal at two decimals of a percent
+  adoption: 14 of 14 equal at two decimals of a percent
+C. Model lines from our computing cost against the lines read off the published Figure 5
+  journal, panel (a) trend: at 2010 ours 0.49005, published 0.48762, gap +0.5 percent: passed. Other points: 7 of 7 readable ones within 4 percent or one pixel; 6 hidden by the data line, 6 of them still within
+  journal, panel (b) adoption: at 2023 ours 0.03938, published 0.03924, gap +0.4 percent: passed. Other points: 10 of 10 readable ones within 4 percent or one pixel; 3 hidden by the data line, 1 of them still within
+  journal, panel (c) AI share: at 2023 ours 0.02135, published 0.02130, gap +0.3 percent: passed. Other points: 11 of 11 readable ones within 4 percent or one pixel; 2 hidden by the data line, 1 of them still within
+  journal, panel (d) AI share by size: at log sales 11.31 ours 0.03472, published 0.03461, gap +0.3 percent: passed. Other points: 10 of 10 readable ones within 4 percent or one pixel; 4 hidden by the data line, 2 of them still within
+  working paper, panel (a) trend: at 2010 ours 0.49005, published 0.48768, gap +0.5 percent: passed. Other points: 7 of 7 readable ones within 4 percent or one pixel; 6 hidden by the data line, 6 of them still within
+  working paper, panel (b) adoption: at 2023 ours 0.03938, published 0.03883, gap +1.4 percent: passed. Other points: 10 of 10 readable ones within 4 percent or one pixel; 3 hidden by the data line, 1 of them still within
+  working paper, panel (c) AI share: at 2023 ours 0.02135, published 0.02128, gap +0.4 percent: passed. Other points: 11 of 11 readable ones within 4 percent or one pixel; 2 hidden by the data line, 2 of them still within
+  working paper, panel (d) AI share by size: at log sales 11.31 ours 0.03472, published 0.03460, gap +0.4 percent: passed. Other points: 9 of 10 readable ones within 4 percent or one pixel (outside: log sales 4.07); 4 hidden by the data line, 1 of them still within
+  Match rule on the journal's figure, the four main points: passed
+  The same rule on the journal's other 53 points with none set apart, as it was first written: 48 within, 2 outside, 3 no reading
+D. How much the open choices move the 2023 model values (adoption rate, AI share)
+  default (archived table, 2023 as printed): 0.0394, 0.0214
+  the authors' own cost column: 0.0394, 0.0214
+  Epoch AI's present table: 0.0394, 0.0214
+  only cards named GeForce or GTX (no TITAN Xp): 0.0403, 0.0218
+  all TITAN cards (with Titan V): 0.0380, 0.0206
+  no printed input: trend fitted on 2010 to 2022: 0.0361, 0.0196
+  threshold solved exactly from condition 17 at the printed fixed cost of 0.085: adoption rate 0.0000021; market sizes of panel (d) that adopt: 0, against 9 with the script's formula
+E. The headline (not improved: a result file, no code or postings behind it)
+  Workbook: 2010 0.12 percent, 2021 1.62 percent; 2023 over 2010 = 11.4. The paper: 0.12 percent, 1.61 percent, more than tenfold

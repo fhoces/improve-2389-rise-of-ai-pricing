@@ -1,0 +1,9 @@
+Python against the authors' script in Octave, time series (3 columns, 14 rows): passed (largest relative gap 2.7e-11)
+Python against the authors' script in Octave, cross series (7 columns, 16 rows): passed (largest relative gap 2.7e-11)
+AI labor and computing (lines 23 and 25) against numerical maximization, 9 cases: passed
+Threshold solved exactly from condition 17 against numerical maximization, 3 cases: passed
+Threshold as written in the authors' script (line 37) against numerical maximization, 3 cases: smaller, by the same factor in each case: 0.1392, 0.1392, 0.1392
+The script's threshold equals the exact one at a fixed cost of chi^(1/(1-alpha-gamma)) = 4.44e-06: passed
+Closed form printed in the working paper, Online Appendix E.1.3 (PDF page 98), over the script's threshold, 3 cases: 6.1215, 6.1215, 6.1215. The exact solution over the script's: 7.1856, 7.1856, 7.1856
+Hidden-point flag: not set at the free end of a line, set where the data line touches it or lies over it: passed
+Cards used are all released in 2010 to 2023: passed

@@ -1,0 +1,8 @@
+journal, panel (a): 349 columns read, 249 hidden, largest gap 0.8 pixels, 0 outside 4 percent or one pixel
+journal, panel (b): 396 columns read, 170 hidden, largest gap 0.6 pixels, 0 outside 4 percent or one pixel
+journal, panel (c): 523 columns read, 72 hidden, largest gap 1.6 pixels, 0 outside 4 percent or one pixel
+journal, panel (d): 401 columns read, 162 hidden, largest gap 0.9 pixels, 0 outside 4 percent or one pixel
+working paper, panel (a): 371 columns read, 254 hidden, largest gap 0.4 pixels, 0 outside 4 percent or one pixel
+working paper, panel (b): 445 columns read, 180 hidden, largest gap 3.8 pixels, 0 outside 4 percent or one pixel
+working paper, panel (c): 547 columns read, 75 hidden, largest gap 0.7 pixels, 0 outside 4 percent or one pixel
+working paper, panel (d): 385 columns read, 147 hidden, largest gap 1.6 pixels, 1 outside 4 percent or one pixel (near x = 4.07)

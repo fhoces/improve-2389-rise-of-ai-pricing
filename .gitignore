@@ -1,0 +1,13 @@
+__pycache__/
+*.pdf
+*.zip
+# files of the authors, or built from their files: fetched or made by the scripts, never committed
+improved/inputs/ai_pricing_model.m
+improved/inputs/Moments_for_Model.xlsx
+improved/out/fig5_time_authors.csv
+improved/out/fig5_authors.png
+improved/test/work/
+# public inputs, fetched by the scripts
+improved/inputs/epoch_ml_hardware_*.csv
+improved/inputs/cpi_u_monthly.csv
+improved/out/fig5_ours.png
