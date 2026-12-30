@@ -5,7 +5,7 @@ Journal of Monetary Economics 157 (January 2026), 103875. Working paper: FRBSF W
 **What was improved, and how it was checked: see the report, [IMPROVEMENT-REPORT.md](IMPROVEMENT-REPORT.md).**
 
 This repository holds one improvement made by the census of quantitative analyses of AI and the US economy. The project lead
-ruled that the study's score stays at 4 of 7: the headline, the rise of AI pricing jobs, decides the score, and it needs private
+ruled that the study's score stays at 3 of 6: the headline, the rise of AI pricing jobs, decides the score, and it needs private
 job postings. What the improvement adds is Python code that draws the model lines of the paper's Figure 5 without MATLAB, and
 builds the yearly cost of AI computing that drives them from public data. The model's 2023 adoption rate comes out at 0.0394
 against 0.0392 read off the published figure. The repository holds none of the authors' materials: the scripts fetch them.

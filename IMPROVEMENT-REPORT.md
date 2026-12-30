@@ -5,17 +5,17 @@
 | Study | The rise of AI pricing: Trends, driving forces, and implications for firm performance |
 | Authors | Jonathan J. Adams, Min Fang, Zheng Liu and Yajie Wang, 2026 |
 | Version used | Journal of Monetary Economics 157 (January 2026), 103875, https://doi.org/10.1016/j.jmoneco.2025.103875; for the Online Appendix, FRBSF Working Paper 2024-33, revised May 2025, https://doi.org/10.24148/wp2024-33 |
-| Census score before | 4 of 7: data private. The authors published the yearly series behind the headline, not the job postings or the code that makes it |
-| Census score after | 4 of 7, no change, by the ruling of the project lead of 22 December 2026 (section 1). Marks "our translation", "our code" and "inputs taken as printed" |
+| Census score before | 3 of 6: data private. The authors published the yearly series behind the headline, not the job postings or the code that makes it |
+| Census score after | 3 of 6, no change, by the ruling of the project lead of 22 December 2026 (section 1). Marks "our translation", "our code" and "inputs taken as printed" |
 | Date | 21 December 2026; second check 22 December 2026 |
 | Done by | Claude Opus 5.6, under the census project's improvement protocol |
 | Cost | 5.29 dollars at API list prices: 3.24 for the code and its checks and 2.05 for the second check |
 
 ## 1. Summary
-The score does not move. The project lead ruled on 22 December 2026 that it stays at 4 of 7, because the headline decides it:
+The score does not move. The project lead ruled on 22 December 2026 that it stays at 3 of 6, because the headline decides it:
 the rise of the share of AI pricing jobs rests on private job postings, and this work cannot reproduce it. The ruling does not
 use the secondary result below. Had the study been scored on Figure 5, this work would have reproduced it, and that would have
-put it at 6 of 7.
+put it at 5 of 6.
 
 What can now be run: the authors' script for the paper's model needs MATLAB, a paid program, and the series that drives the
 model came as typed numbers with no code. This work adds a Python translation of the script and code that builds that series,
@@ -96,7 +96,7 @@ have not been asked.
 ## 5. What it does not do
 - It does not reproduce the headline, the rise of the share of AI pricing jobs among pricing jobs from 0.12 percent in
   2010 to 1.34 percent in early 2024. That needs the private job postings. The project lead ruled that the headline decides the
-  score, so the score stays at 4 of 7.
+  score, so the score stays at 3 of 6.
 - It does not reproduce the regressions on firm growth, markups and stock returns.
 - The dashed data lines of panels (b), (c) and (d) are the authors' published numbers, not computed here.
 - It does not judge the model or its parameter values.
